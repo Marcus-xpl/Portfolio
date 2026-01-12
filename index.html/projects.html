@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="sr">
+  <head>
+    <!-- Definição de charset                             /                               LINK GERADOR IMG:   https://labs.google/fx/pt/tools/image-fx                  -->
+    <meta charset="UTF-8" />
+    <!-- Configurações de viewport para dispositivos móveis -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Título da página -->
+    <title>Projetos</title>
+
+    <!-- Fonte do Google para ícones -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    
+    <!-- Arquivos de estilos CSS -->
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    
+    <link rel="stylesheet" href="./styles/components/navbar.css" />
+    <link rel="stylesheet" href="./styles/components/footer.css" />
+
+    
+    <link rel="stylesheet" href="./styles/pages/projects.css" />
+    <!-- Favicon do site -->
+    <link rel="icon" href="./assets/icons/flame.png" />
+
+    <!-- Bibliotecas externas -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+  </head>
+
+  <body>
+    <!-- ====== Header / Navbar ====== -->
+    <header>
+      <nav class="navbar">
+        <!-- Logo que volta para o início da página -->
+        <a href="./index.html" aria-label="logo returns to the homepage">
+          <img src="./assets/icons/Logo.png" alt="Logo" id="logo" />
+        </a>
+
+        <!-- Lista de links da navbar -->
+        <ul class="nav-list">
+          <hr />
+          <li>
+            <a href="./index.html" class="item">
+              <span class="material-symbols-outlined">home</span>
+              <p>Início</p>
+            </a>
+          </li>
+          <li>
+            <a href="./index.html#about" class="item">
+              <span class="material-symbols-outlined nav-icon">account_circle</span>
+              <p>Sobre</p>
+            </a>
+          </li>
+          <li>
+            <a href="./index.html#skills" class="item">
+              <span class="material-symbols-outlined">bolt</span>
+              <p>Skills</p>
+            </a>
+          </li>
+          <li>
+            <a href="./index.html#projects" class="item">
+              <span class="material-symbols-outlined">token</span>
+              <p>Projetos</p>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Menu mobile (hamburger) -->
+        <div class="mobile-menu">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ====== Main / Conteúdo principal ====== -->
+    <main>
+      <!-- Espaço vazio para espaçamento inicial -->
+      <div class="void"></div>
+
+      <!-- Título da página -->
+      <div class="title">
+        <div class="content">
+          <h1 class="display">Projetos</h1>
+          <div>
+<br>
+            <h3 class="subtitle" id="subtitle">Explore meus projetos e conheça um pouco mais sobre minhas habilidades. 💻</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- Conteúdo dos cards -->
+      <div class="content">
+        <div class="container">
+          <div class="card-wrapper">
+            <div class="card-list">
+
+
+
+
+
+
+              <!-- ====== CARD 1: Portfólio ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover1" class="card-link">
+                  <img src="./assets/img/Art.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <!-- Badges de tecnologias -->
+                    <div class="badges">
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      
+                    </div>
+                    <h2 class="card-title">Layout Criativo</h2>
+                    <p class="description">É um projeto experimental, focado na apresentação visual e estrutura do site.</p>
+                  </div>
+                </button>
+
+                <!-- Popover / Detalhes do card  -->
+                <dialog class="popover" id="popover1" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">Portfólio - Experimental</h1>
+                        <h3 class="subtitle">Plataforma para apresentação pessoal.</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+                            Portfólio desenvolvido com intuito de realizar minha apresentação <span class="highlight">pessoal e profissional.</span>
+                          </p>
+                          <p>
+                            Este portfólio foi desenvolvido com<span class="highlight"> HTML e CSS </span>como um exercício criativo e técnico. Aqui, apresento um layout personalizado e uma breve introdução,
+                            explorando identidade visual e design de forma leve e pessoal. É um projeto experimental, focado na apresentação visual e estrutura do<span class="highlight"> site.</span>
+                          </p>
+
+                          <!-- Botões de repositório e deploy -->
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/Layout_Criativo" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="https://marcus-xpl.github.io/Layout_Criativo/index.html/" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+
+                        <!-- Ícones de tecnologias -->
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Botão para fechar popover -->
+                    <button popovertarget="popover1" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img1"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+              <!-- ====== CARD 2: Condo Cash ====== -->
+
+              <div class="card-item html css bs front-end">
+                <button popovertarget="popover2" class="card-link">
+                  <img src="./assets/img/Investimento.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      <p class="badge js-badge">JavaScript</p>
+                      <p class="badge bs-badge">Bootstrap</p>
+                    </div>
+                    <h2 class="card-title">Condo Cash</h2>
+                    <p class="description">
+                     O projeto busca apresentar propostas de reforma para associações e condomínios,
+                      visando atender às necessidades de melhoria e modernização das construções.
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover2" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">Condo_Cash</h1>
+                        <h3 class="subtitle">Reforma – Site Institucional.</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+                            O projeto busca apresentar propostas de reforma para associações e condomínios, visando atender 
+                            <span class="highlight">às necessidades de melhoria e modernização das construções.</span>
+
+                          </p>
+                          <p>
+                            Foi desenvolvido utilizando <span class="highlight">HTML, CSS e JavaScript,</span> além de boas práticas de
+                            <span class="highlight">Bootstrap.</span>
+                          </p>
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/Condo_Cash" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="https://marcus-xpl.github.io/Condo_Cash/index.html/" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" />
+                          
+                        </div>
+                      </div>
+                    </div>
+                    <button popovertarget="popover2" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img2"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+              <!-- ====== CARD 3: Flash Bolt ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover3" class="card-link">
+                  <img src="./assets/img/Chat.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      <p class="badge js-badge">JavaScript</p>
+                      <p class="badge Figma-badge">Figma</p>
+                      
+                    </div>
+                    <h2 class="card-title">Flash Bot</h2>
+                    <p class="description">
+                    O FlashBot pode ser utilizado em projetos educativos, atividades interativas, experimentos com JavaScript, 
+                    ou até mesmo como base para projetos maiores.
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover3" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">Flash_Bot</h1>
+                        <h3 class="subtitle">Chat Bot com JavaScript.</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+                            FlashBot é um chatbot simples, leve e fácil de usar, desenvolvido para responder perguntas em <span class="highlight">português e inglês</span> com frases aleatórias,
+                            tornando as conversas mais naturais e dinâmicas.
+                            
+                          </p>
+                          <p>
+                            Desenvolvido utilizando <span class="highlight">HTML, CSS e JavaScript,</span> para praticar lógica de programação.
+                          </p>
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/FlashBot" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="https://marcus-xpl.github.io/FlashBot/index.html/" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button popovertarget="popover3" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img3"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+
+              <!-- ====== CARD 4: Calculadora Web ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover4" class="card-link">
+                  <img src="./assets/img/Calculadora.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      <p class="badge js-badge">JavaScript</p>
+                    </div>
+                    <h2 class="card-title">Calculadora</h2>
+                    <p class="description">
+                      
+                      projeto funcional de uma calculadora básica desenvolvida com HTML , CSS e JavaScript puro.
+
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover4" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">Calculadora - Web</h1>
+                        <h3 class="subtitle">Calculadora com JavaScript.</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+                            Permite ao usuário realizar operações matemáticas simples<span class="highlight"> (adição, subtração, multiplicação e divisão)</span> diretamente no navegador,
+                            sem necessidade de bibliotecas externas.
+                          </p>
+                          <p>
+                            Desenvolvido utilizando <span class="highlight">HTML, CSS e JavaScript,</span> para praticar lógica de programação. 
+                          </p>
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/Calculator" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="https://marcus-xpl.github.io/Calculator/index.html/" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button popovertarget="popover4" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img4"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+
+
+              <!-- ====== CARD 5: Relogio Web ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover5" class="card-link">
+                  <img src="./assets/img/Relogio.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      <p class="badge js-badge">JavaScript</p>
+                    </div>
+                    <h2 class="card-title">Relógio Responsivo</h2>
+                    <p class="description">
+                      
+                      projeto simples, desenvolvido com HTML, CSS e JavaScript puro, que exibe um relógio digital em tempo real
+                      e permite ao usuário alternar entre os modos escuro e claro.
+
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover5" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">Relogio - Web</h1>
+                        <h3 class="subtitle">Relógio Responsivo com Tema Dinâmico.</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+
+                            Desenvolvido com<span class="highlight"> HTML, CSS e JavaScript,</span> que exibe um relógio digital em tempo real e permite ao usuário
+                            alternar entre os modos escuro e claro. O projeto é inteiramente executado no navegador, sem dependência de bibliotecas externas, e utiliza localStorage
+                            para salvar a preferência de tema do usuário.
+
+                          </p>
+                          <p>
+                            Desenvolvido utilizando<span class="highlight"> HTML, CSS e JavaScript.</span>  O projeto é inteiramente executado no navegador, sem dependência de bibliotecas externas,
+                             e utiliza<span class="highlight"> localStorage</span> para salvar a preferência de tema do usuário. 
+                          </p>
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/Relogio_Web" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="https://marcus-xpl.github.io/Relogio_Web/index.html/" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button popovertarget="popover5" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img5"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+
+
+               <!-- ====== CARD 6: RNumberPop ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover6" class="card-link">
+                  <img src="./assets/img/Gerador.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      <p class="badge js-badge">JavaScript</p>
+                    </div>
+                    <h2 class="card-title">NumberPop</h2>
+                    <p class="description">
+                      
+                    Gerador de número aleatório feito com HTML, CSS e JavaScript. Ele utiliza manipulação do DOM para criar todos os elementos
+                    da interface de forma dinâmica, aplicar estilos diretamente pelo JavaScript, e adicionar interatividade com eventos.
+
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover6" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">NumberPop - Gerador</h1>
+                        <h3 class="subtitle">Números com Manipulação de DOM.</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+
+
+                            Este projeto é um gerador de número aleatório desenvolvido com<span class="highlight"> HTML, CSS e JavaScript.</span> Ele permite ao usuário definir um
+                            intervalo personalizado e, com um clique, gerar um número dentro desse limite. Simples e direto, o projeto demonstra o uso
+                            de<span class="highlight"> lógica básica em JavaScript, manipulação do DOM</span> e interações com o usuário.
+
+
+                          </p>
+                          <p>
+                             
+                          </p>
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/NumberPop" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="https://marcus-xpl.github.io/NumberPop/index.html/" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button popovertarget="popover6" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img6"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+
+              <!-- ====== CARD 7: CINEMA ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover7" class="card-link">
+                  <img src="./assets/img/Cinema.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      <p class="badge js-badge">JavaScript</p>
+                    </div>
+                    <h2 class="card-title">Cinema</h2>
+                    <p class="description">
+                      
+                    Desenvolvido com HTML, CSS e JavaScript, o projeto Cine Super tem como objetivo simular uma plataforma online de exibição de filmes. O site apresenta um layout moderno
+                    e responsivo.
+
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover7" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">Cine - Super</h1>
+                        <h3 class="subtitle">Cinema Site</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+
+
+                            Desenvolvido com<span class="highlight"> HTML, CSS e JavaScript,</span> o projeto Cine Super tem como objetivo simular uma plataforma online de exibição de filmes. O site apresenta um 
+                            layout moderno e responsivo, inspirado em serviços de streaming, permitindo explorar cartazes de filmes, sinopses, classificações e detalhes de cada título.
+
+                          </p>
+                          <p>
+
+
+                            A interface foi construída com foco na experiência do usuário, utilizando animações suaves, organização por categorias e interatividade dinâmica via JavaScript.
+                            O projeto demonstra habilidades em<span class="highlight">estruturação semântica (HTML), estilização visual (CSS)</span>  e<span class="highlight"></span> manipulação de eventos e dados (JavaScript).</span> 
+
+
+                             
+                          </p>
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/Cinema" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="https://marcus-xpl.github.io/Cinema/index.html/" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button popovertarget="popover7" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img7"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+
+
+              <!-- ====== CARD 8: ALURA BOOKS ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover8" class="card-link">
+                  <img src="./assets/img/Livros.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      <p class="badge js-badge">JavaScript</p>
+                    </div>
+                    <h2 class="card-title">Alura Books</h2>
+                    <p class="description">
+
+                      O Alura Books é um projeto desenvolvido com HTML, CSS e JavaScript, que simula uma livraria digital moderna. O site apresenta uma interface responsiva e intuitiva.
+                    
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover8" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">Alura - Books</h1>
+                        <h3 class="subtitle">Subit</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+
+
+
+                            O Alura Books é um projeto desenvolvido com<span class="highlight"> HTML, CSS e JavaScript,</span> que simula uma livraria digital moderna. O site apresenta uma interface responsiva
+                            e intuitiva, permitindo ao usuário explorar livros, autores e categorias, com destaque para o design limpo e organizado.
+
+
+                          </p>
+                          <p>
+
+
+
+
+
+
+
+                             
+                          </p>
+                          <div class="buttons">
+                            <a href="#" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="#" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button popovertarget="popover8" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img8"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+
+
+              <!-- ====== CARD 9: NODE LOGIN  ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover9" class="card-link">
+                  <img src="./assets/img/Usuarios.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+                      <p class="badge js-badge">JavaScript</p>
+                      <p class="badge node-badge">Node.js</p>
+                    </div>
+                    <h2 class="card-title">Sistema de Usuários </h2>
+                    <p class="description">
+
+
+                      Este é um sistema de gerenciamento de usuários feito com Node.js, utilizando o terminal como interface (CLI).
+                      Permite cadastrar, fazer login, listar e deletar usuários.
+                      
+                    
+
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover9" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title">Sistema de Usuários </h1>
+                        <h3 class="subtitle">Sistema com javascript</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+
+
+                            Este é um sistema de gerenciamento de usuários feito com Node.js, utilizando o terminal como interface (CLI).
+                            Permite<span class="highlight"> cadastrar, fazer login, listar e deletar</span> usuários. com os dados salvos em um arquivo
+                            <span class="highlight"> .JSON</span>
+
+
+                          </p>
+                          <p>
+                             
+                          </p>
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/Nodejs_login" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                          </div>
+                        </div>
+
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button popovertarget="popover9" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img9"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+
+
+
+                            <!-- ====== CARD 10: CONTROLE DE EMCOMENDAS ====== -->
+
+              <div class="card-item html css js front-end">
+                <button popovertarget="popover10" class="card-link">
+                  <img src="./assets/img/Encomenda.jpg" alt="" class="card-image" />
+                  <div class="card-content">
+                    <div class="badges">
+                      <p class="badge html-badge">HTML</p>
+                      <p class="badge css-badge">CSS</p>
+                      <p class="badge js-badge">JavaScript</p>
+                    </div>
+                    <h2 class="card-title">Check Send</h2>
+                    <p class="description">
+
+                      com o objetivo de facilitar o controle de encomendas por meio de uma interface web simples,
+                      eficiente e intuitiva. O sistema permite o registro, atualização de status. filtragem e gerenciamento de pedidos em tempo real.
+                    
+
+                    </p>
+                  </div>
+                </button>
+
+                <dialog class="popover" id="popover10" popover="manual">
+                  <div class="content">
+                    <div class="info">
+                      <div class="heading">
+                        <h1 class="title"> Check - Send</h1>
+                        <h3 class="subtitle">Controle de Encomendas.</h3>
+                      </div>
+                      <div class="divider"></div>
+                      <div class="data">
+                        <div>
+                          <p>
+
+
+                            O objetivo principal do<span class="highlight"> Check_Send</span> é oferecer uma solução prática para o acompanhamento de encomendas,
+                            permitindo que pequenos comerciantes, vendedores independentes ou organizadores de entregas tenham controle visual e funcional dos pedidos
+                            realizados. <br><br>
+
+                            Desenvolvido com<span class="highlight"> HTML, CSS e JavaScript.</span> Ele permite ao usuário ultilizar o filtro de busca por nome,
+                            produto ou status e Modo escuro ou claro para melhor usabilidade.
+                            
+
+                          </p>
+                          <p>
+                             
+                          </p>
+                          <div class="buttons">
+                            <a href="https://github.com/Marcus-xpl/Check_Send" target="_blank" class="rep">
+                              <span class="material-symbols-outlined">star</span>Repositório
+                            </a>
+                            <a href="https://marcus-xpl.github.io/Check_Send/index.html/" target="_blank" class="dep">
+                              <span class="material-symbols-outlined">exit_to_app</span>Deploy
+                            </a>
+                          </div>
+                        </div>
+
+                        <div class="technologies">
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
+                          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="divider"></div>
+                    <button popovertarget="popover10" popovertargetaction="hide" class="icon">❌</button>
+                    <div class="img" id="img10"></div>
+                  </div>
+                </dialog>
+              </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+
+
+
+
+    <!-- ====== Divider ====== -->
+    <hr class="divider" />
+<br>
+    <!-- ====== Footer ====== -->
+    <footer>
+      <div id="copy">
+        <p class="no-select" id="copy-text">Marcus Vinicius © 2026</p>
+      </div>
+    </footer>
+  </body>
+<br>
+  <!-- ====== Scripts externos ====== -->
+  <script src="./scripts/projects.js"></script>
+  <script src="./scripts/navbar.js"></script>
+
+  <!-- ScrollReveal: animações de entrada -->
+  <script>
+    ScrollReveal({
+      reset: false,
+      distance: "60px",
+      duration: 2500,
+      delay: 100,
+    });
+
+    ScrollReveal().reveal("#logo", { delay: 250, origin: "left" });
+    ScrollReveal().reveal(".mobile-menu", { delay: 250, origin: "right" });
+    ScrollReveal().reveal(".nav-list", { delay: 500, origin: "top", interval: 200 });
+    ScrollReveal().reveal(".title .content, .filter", { delay: 250, origin: "bottom" });
+    ScrollReveal().reveal(".card-list", { delay: 500, origin: "bottom" });
+  </script>
+
+  <!-- Typewriter: efeito de digitação -->
+  <script>
+    var phrase = document.getElementById("subtitle");
+
+    var typewriter = new Typewriter(phrase, { loop: false, delay: 50 });
+    typewriter.pauseFor(2000).typeString("Explore meus projetos e conheça um pouco mais sobre minhas habilidades. 💻").start();
+  </script>
+
+  <!-- Abrir popovers pelo hash da URL -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const hash = window.location.hash;
+      if (hash) {
+        const popoverId = hash.substring(1);
+        const dialog = document.getElementById(popoverId);
+
+        if (dialog && typeof dialog.showModal === "function") {
+          dialog.showModal();
+        }
+      }
+    });
+
+    // Fechar popovers
+    const closeButtons = document.querySelectorAll('button[popovertargetaction="hide"]');
+    closeButtons.forEach((button) => {
+      button.addEventListener("click", function () {
+        const targetPopoverId = this.getAttribute("popovertarget");
+        const targetDialog = document.getElementById(targetPopoverId);
+        if (targetDialog && typeof targetDialog.close === "function") {
+          targetDialog.close();
+        }
+        history.replaceState(null, null, " ");
+      });
+    });
+  </script>
+</html>

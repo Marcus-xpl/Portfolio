@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="sr">
+  <head>
+    <!-- Define que o documento é HTML5 -->
+    <meta charset="UTF-8" />
+
+    <!-- Configura a página para ser responsiva em dispositivos móveis -->
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0" name="viewport" />
+
+    <!-- Título da aba do navegador -->
+    <title>Portfólio</title>
+
+    <!-- Fonte de ícones do Google (Material Symbols) -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+
+    <!-- Biblioteca CSS do Swiper (carrossel de slides) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Arquivos CSS -->
+    <link rel="stylesheet" href="./styles/reset.css" />
+    <link rel="stylesheet" href="./styles/main.css" />
+    <link rel="stylesheet" href="./styles/components/navbar.css" />
+    <link rel="stylesheet" href="./styles/components/footer.css" />
+    <link rel="stylesheet" href="./styles/pages/home.css" />
+
+    <!-- Ícone da aba (favicon) -->
+    <link rel="icon" href="./assets/icons/flame.png" />
+
+    <!-- Biblioteca de animações de entrada (ScrollReveal) -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!-- Script externo para estatísticas de acesso (Counter.dev) -->
+    <script src="https://cdn.counter.dev/script.js" data-id="c4585980-9a94-42e7-b91b-a69b24dd55a3" data-utcoffset="-3"></script>
+  </head>
+
+  <body>
+    <!-- Cabeçalho com barra de navegação -->
+    <header>
+      <nav class="navbar">
+        <!-- Logo que volta para o início da página -->
+        <a href="./index.html" aria-label="logo returns to the homepage">
+          <img src="./assets/icons/Logo.png" alt="Logo" id="logo" />
+        </a>
+
+        <!-- Menu de navegação -->
+        <ul class="nav-list">
+          <hr />
+          <li>
+            <a href="#about" aria-label="Seção Sobre" class="item">
+              <span class="material-symbols-outlined nav-icon">account_circle</span>
+              <p>Sobre</p>
+            </a>
+          </li>
+          <li>
+            <a href="#skills" aria-label="Seção Habilidades" class="item">
+              <span class="material-symbols-outlined">bolt</span>
+              <p>Skills</p>
+            </a>
+          </li>
+          <li>
+            <!-- Abre outra página (projects.html) em nova aba -->
+            <a href="./projects.html" aria-label="Seção Projetos" class="item">
+              <span class="material-symbols-outlined">token</span>
+              <p>Projetos</p>
+            </a>
+          </li>
+          <li>
+            <a href="#contact" aria-label="Seção Contatos" class="item">
+              <span class="material-symbols-outlined">call</span>
+              <p>Contato</p>
+            </a>
+          </li>
+        </ul>
+
+        <!-- Menu "hambúrguer" para celular -->
+        <div class="mobile-menu">
+          <div class="bar"></div>
+          <div class="bar"></div>
+          <div class="bar"></div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- SEÇÃO HOME -->
+      <section id="home">
+        <div>
+          <div class="background-image"></div> <!-- Imagem de fundo -->
+          <div class="container">
+            <div class="content">
+              <!-- Nome em destaque -->
+              <div class="title">
+                <h1 class="display" id="home-title">Marcus</h1>
+                <h1 class="display" id="home-title">Vinicius</h1>
+              </div>
+              <!-- Subtítulo -->
+              <div class="info">
+                <p id="home-subtitle">Desenvolvedor Front-End.</p>
+              </div>
+            </div>
+
+            <!-- animada girando -->
+            <div class="autoRotateAnimation" id="profile-star">
+              <img class="autoRotateAnimation" src="./assets/icons/" alt="" />
+            </div>
+          </div>
+          
+        </div>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- SEÇÃO SOBRE -->
+      <section id="about">
+        <div class="content">
+          <div class="info">
+            <div class="text">                                
+              <div>
+                <h1 class="display" id="about-title">Sobre</h1>
+<br>
+                <!-- Texto de apresentação -->
+                <p id="about-description">
+                 
+              Trabalho com <span class="highlight">Desenvolvimento Web</span> , criando e mantendo interfaces com <span class="highlight">HTML, CSS e JavaScript.</span>  
+              Participo da <span class="highlight">integração de APIs REST,</span> correção de bugs e melhorias em sistemas internos.
+              Tenho contato com <span class="highlight">Back-End em PHP</span> e banco de dados <span class="highlight">SQL/MariaDB,</span> além de colaborar em metodologias ágeis <span class="highlight">(Scrum)</span> para garantir entregas eficientes e de qualidade.
+              </p>
+              </div>
+
+              <!-- Link para currículo em PDF -->
+              <div class="curriculum">
+                <a href="./documents/resume.pdf" rel="noreferrer noopener" target="_blank" type="application/pdf" id="curriculum">
+                  Curriculo
+                </a>
+              </div>
+            </div>
+
+            <!-- Foto de perfil e avatar cartoon -->
+            <div class="image">
+              <img id="profile-picture" src="./assets/img/perfil.jpg" alt=" Marcus - Fotografia Pessoal" />
+              <div class="notion">
+                <img src="./assets/img/ccc.jpeg" alt="Retrato Cartoon" id="notion-avatar" />   <!-- avatar cartoon -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <hr class="divider" />
+
+      <!-- SEÇÃO SKILLS -->
+      <section id="skills">
+        <div class="content">
+          <div class="title no-select">
+            <h1 id="skills-title" class="display">Skills</h1>
+            <p id="skills-subtitle">Principais tecnologias e competências técnicas</p>
+          </div>
+
+          <!-- Ícones das skills -->
+          <div class="icons no-select">
+            <img class="icon html no-select" src="./assets/icons/html.png" alt="HTML" />
+            <img class="icon css no-select" src="./assets/icons/css.png" alt="CSS" />
+            <img class="icon javascript no-select" src="./assets/icons/javascript.png" alt="Javascript" />
+            <img class="icon bootstrap no-select" src="./assets/icons/bootstrap.png" alt="bootstrap" />
+            <img class="icon mysql no-select" src="./assets/icons/mysql.png" alt="mysql" />
+            <img class="icon figma no-select" src="./assets/icons/figma.png" alt="figma" />
+          </div>
+
+          <!-- Lista de habilidades em texto -->
+          <div class="text">
+            <p>HTML5</p><span class="no-select">·</span>
+            <p>CSS3</p><span class="no-select">·</span>
+            <p>JavaScript</p><span class="no-select">·</span>
+            <p>PHP</p><span class="no-select">·</span>
+            <p>BootStrap</p><span class="no-select">·</span>
+            <p>MySql</p><span class="no-select">·</span>
+            <p>Figma</p><span class="no-select">·</span>
+            <p>Scrum</p><span class="no-select"></span>
+            
+          </div>
+        </div>
+      </section>
+
+      <hr class="divider" />
+
+
+
+
+
+
+
+
+
+                                                <!--      LINK GERADOR IMG:   https://labs.google/fx/pt/tools/image-fx           -->
+                                                      
+
+
+      <!-- SEÇÃO PROJETOS -->
+      <section id="projects">
+        <div class="container">
+          <div class="title no-select">
+            <h1 id="projects-title" class="display">Projetos</h1>
+<br>
+            <p id="projects-subtitle">Últimas aplicações desenvolvidas</p>
+          </div>
+          <!-- Link para página com todos os projetos -->
+          <a href="./projects.html" target="_blank" aria-label="Abrir página de projetos em uma nova aba" class="seemore material-symbols-outlined" >arrow_circle_right</a>
+
+        </div>
+
+
+        
+
+        <!-- Carrossel de projetos (Swiper) -->
+        <div class="projects-content">
+          <div class="container swiper">
+            <div class="card-wrapper">
+              <div class="card-list swiper-wrapper">
+                
+                <!-- Projeto 1 -->
+                <div class="card-item swiper-slide">
+                  <a href="./projects.html#popover3" aria-label="Abrir projeto 1 em uma nova aba" class="card-link">
+                    <img src="./assets/img/Chat.jpg" alt="Capa do projeto portfólio1.0" class="card-image" />
+                    <div class="card-content">
+                      <div class="badges">
+                        <p class="badge html-badge">HTML</p>
+                        <p class="badge css-badge">CSS</p>
+                        <p class="badge js-badge">JavaScript</p>
+                        
+                        
+                      </div>
+                      <h2 class="card-title">Flash Bolt</h2>
+                      <button class="card-button material-symbols-outlined">arrow_forward</button>
+                    </div>
+                  </a>
+                </div>
+
+                <!-- Projeto 2 -->
+                <div class="card-item swiper-slide">
+                  <a href="./projects.html#popover7" aria-label="Abrir projeto 2 em uma nova aba" class="card-link">
+                    <img src="./assets/img/Cinema.jpg" alt="Capa do projeto Condo Cash" class="card-image" />
+                    <div class="card-content">
+                      <div class="badges">
+
+                        <p class="badge html-badge">HTML</p>
+                        <p class="badge css-badge">CSS</p>
+                        <p class="badge js-badge">JavaScript</p>
+
+                      </div>
+                      <h2 class="card-title">Cinema</h2>
+                      <button class="card-button material-symbols-outlined">arrow_forward</button>
+                    </div>
+                  </a>
+                </div>
+
+                <!-- Projeto 3 -->
+                <div class="card-item swiper-slide">
+                  <a href="./projects.html#popover2" aria-label="Abrir projeto 3 em uma nova aba" class="card-link">
+                    <img src="./assets/img/Investimento.jpg" alt="Capa do FlashBot" class="card-image" />
+                    <div class="card-content">
+                      <div class="badges">
+
+                        <p class="badge html-badge">HTML</p>
+                        <p class="badge css-badge">CSS</p>
+                        <p class="badge js-badge">JavaScript</p>
+                        
+
+                      </div>
+                      <h2 class="card-title">Condo Cash</h2>
+                      <button class="card-button material-symbols-outlined">arrow_forward</button>
+                    </div>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Bolinhas de navegação do carrossel -->
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SEÇÃO CONTATO -->
+      <div id="contact">
+        <div class="content">
+          <div class="contact">
+            <p id="contact-text">CONTATO</p>
+            <div class="info">
+              <p id="contact-phone">+55 (11) 91621-5227</p>
+              <p>
+                <a href="mailto:marcusti501@gmail.com" id="contact-mail"> marcusti501@gmail.com </a>
+              </p>
+            </div>
+          </div>
+          <div class="social">
+            <p id="social-text">SOCIAL</p>
+            <div class="icons">
+              <!-- Ícones com links para redes sociais -->
+              <a href="https://wa.me/5511916215227" target="_blank">
+                <img src="./assets/icons/whatsapp.svg" alt="Ícone Whatsapp" />
+              </a>
+              <a href="https://github.com/Marcus-xpl" target="_blank">
+                <img src="./assets/icons/github.svg" alt="Ícone GitHub" />
+              </a>
+              <a href="https://www.linkedin.com/in/marcus-vinicius-780342199/" target="_blank">
+                <img src="./assets/icons/linkedin.svg" alt="Ícone LinkedIn" />
+              </a>
+              <a href="https://www.instagram.com/marcus.xpl?igsh=MTdvejl4M2p0cDE0MQ%3D%3D&utm_source=qr" target="_blank">
+                <img src="./assets/icons/instagram.svg" alt="Ícone instagram" />
+              </a>
+              <a href="#" target="_blank">
+                <img src="./assets/icons/discord.svg" alt="Ícone Discord" />
+              </a>
+              
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+<br>
+    <!-- RODAPÉ -->
+    <footer>
+      <div id="copy">
+        <p class="no-select" id="copy-text">Marcus Vinicius © 2026</p>
+      </div>
+    </footer>
+    <br>
+
+    <!-- Scripts do site -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="./scripts/navbar.js"></script>
+
+    <!-- Configuração do carrossel Swiper -->
+    <script>
+      const swiper = new Swiper(".card-wrapper", {
+        loop: true, // loop infinito
+        slidesPerView: 3, // quantos slides aparecem
+        spaceBetween: 50, // espaçamento entre eles
+
+        autoplay: { // troca automática
+          delay: 5000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        },
+
+        pagination: { // bolinhas de navegação
+          el: ".swiper-pagination",
+          clickable: true,
+          dynamicBullets: true,
+        },
+
+        navigation: { // setas (não usadas aqui)
+          nextEl: ".swiper-button-next",
+          prevEl: ".swiper-button-prev",
+        },
+
+        // Responsividade
+        breakpoints: {
+          0: { slidesPerView: 1 },
+          768: { slidesPerView: 2 },
+          1024: { slidesPerView: 3 },
+        },
+      });
+    </script>
+
+    <!-- Configuração das animações do ScrollReveal -->
+    <script>
+      ScrollReveal({
+        reset: false, // não repete animações ao rolar para cima
+        distance: "60px", // distância da animação
+        duration: 2500,   // tempo da animação
+        delay: 100,       // atraso
+      });
+
+      // Vários elementos revelados com efeito ao rolar
+      ScrollReveal().reveal("#home-title, #about-title, #skills-title, #projects-title", { delay: 125, origin: "left" });
+      ScrollReveal().reveal("#logo, #home-subtitle, #about-description, .curriculum, #skills-subtitle, #projects-subtitle", { delay: 250, origin: "left" });
+      ScrollReveal().reveal("#profile-picture, .seemore, .mobile-menu", { delay: 250, origin: "right" });
+      ScrollReveal().reveal("#profile-star, .notion", { delay: 500, origin: "right" });
+      ScrollReveal().reveal(".background-image", { delay: 250, origin: "top" });
+      ScrollReveal().reveal(".nav-list", { delay: 500, origin: "top", interval: 200 });
+      ScrollReveal().reveal("#home .container, .about .content, #skills .content, .projects-content, .divider", { delay: 250, origin: "bottom" });
+      ScrollReveal().reveal(".bold", { delay: 750, origin: "bottom" });
+    </script>
+  </body>
+</html>
+
